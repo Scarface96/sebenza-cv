@@ -1,0 +1,10 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+.open {
+  background: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+}

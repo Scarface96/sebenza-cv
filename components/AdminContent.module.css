@@ -1,0 +1,164 @@
+.wrap {
+  margin-top: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-3);
+}
+
+.intro p {
+  margin: 0;
+  max-width: 640px;
+  color: var(--muted-foreground);
+  line-height: 1.5;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.cardHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-3);
+}
+
+.field {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.consent,
+.switchRow {
+  display: flex;
+  gap: var(--spacing-3);
+  align-items: flex-start;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.switchRow {
+  align-items: center;
+}
+
+.submit {
+  align-self: flex-start;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.on {
+  color: var(--accent);
+  fill: var(--accent);
+}
+
+.off {
+  color: var(--border-strong);
+}
+
+.body {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+}
+
+.before,
+.after {
+  flex: 1 1 240px;
+  margin: 0;
+  padding: var(--spacing-3);
+  border-radius: var(--radius-sm);
+  white-space: pre-line;
+  font-size: 0.9rem;
+}
+
+.before {
+  background: #f6f1ea;
+}
+
+.after {
+  background: #e3f4ea;
+}
+
+.sectionLabel {
+  margin: 0;
+  font-weight: 700;
+  color: var(--warning);
+}
+
+.skeleton {
+  height: 160px;
+  border-radius: var(--radius-md);
+}
+
+.error {
+  margin: 0;
+  color: var(--error);
+}
+
+.empty {
+  background: var(--card);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-6);
+  text-align: center;
+  color: var(--muted-foreground);
+}
+
+.empty p {
+  margin: 0;
+}
+
+.emptyTitle {
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: var(--spacing-1) !important;
+}

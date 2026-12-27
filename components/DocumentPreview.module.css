@@ -1,0 +1,70 @@
+.paper {
+  background: #ffffff;
+  color: #14211b;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: clamp(18px, 5vw, 44px) clamp(16px, 5vw, 48px);
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  box-shadow: var(--shadow);
+  overflow-wrap: anywhere;
+}
+
+.empty {
+  color: var(--muted-foreground);
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 4px;
+  font-family: Arial, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0b3b2a;
+  letter-spacing: -0.01em;
+}
+
+.contact {
+  margin: 0 0 2px;
+  color: #4a5a52;
+  font-size: 0.86rem;
+}
+
+.h2 {
+  margin: 18px 0 8px;
+  padding-bottom: 3px;
+  border-bottom: 1.5px solid #0e5a3a;
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0b3b2a;
+}
+
+.h3 {
+  margin: 10px 0 2px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.p {
+  margin: 0 0 6px;
+}
+
+.ul {
+  margin: 2px 0 6px;
+  padding-left: 1.2rem;
+}
+
+.ul li {
+  margin-bottom: 2px;
+}
+
+.gap {
+  background: var(--accent-soft);
+  color: #7a4b00;
+  border-radius: 4px;
+  padding: 0 3px;
+  font-weight: 600;
+}

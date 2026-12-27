@@ -1,0 +1,21 @@
+{
+  "name": "Sebenza CV",
+  "short_name": "Sebenza CV",
+  "description": "ATS-friendly CVs, Z83 forms, cover letters and LinkedIn profiles for South African job seekers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b3b2a",
+  "theme_color": "#0e5a3a",
+  "lang": "en-ZA",
+  "categories": ["business", "productivity", "education"],
+  "icons": [
+    { "src": "/_cdn/static/sebenza-cv-app-icon-1024-square.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "/_cdn/static/sebenza-cv-app-icon-1024-square.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Order now", "url": "/order" },
+    { "name": "Track my order", "url": "/track" }
+  ]
+}

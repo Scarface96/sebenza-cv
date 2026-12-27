@@ -1,0 +1,111 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.amountRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--spacing-4);
+  padding: var(--spacing-4);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.amountRow strong {
+  font-family: var(--font-family-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.bank {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.bank > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-4);
+  padding: var(--spacing-2) var(--spacing-4);
+  min-height: 44px;
+  border-top: 1px solid var(--border);
+}
+
+.bank > div:first-child {
+  border-top: none;
+}
+
+.bank dt {
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+}
+
+.bank dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+
+.copyable {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  font-family: var(--font-family-monospace);
+}
+
+.noBank {
+  margin: 0;
+  display: flex;
+  gap: var(--spacing-2);
+  align-items: flex-start;
+  color: var(--muted-foreground);
+  line-height: 1.5;
+}
+
+.noBank svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--primary);
+}
+
+.waButton {
+  background: #1f7a4d !important;
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  padding: var(--spacing-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.optionTitle {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-weight: 700;
+}
+
+.optionNote {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted-foreground);
+  line-height: 1.5;
+}
+
+.payButton {
+  background: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+  font-weight: 700;
+}

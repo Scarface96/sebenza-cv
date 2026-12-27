@@ -1,0 +1,99 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.stars {
+  border: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+}
+
+.stars legend {
+  margin-bottom: var(--spacing-1);
+}
+
+.starBtn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+}
+
+.starBtn:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+.on {
+  color: var(--accent);
+  fill: var(--accent);
+}
+
+.off {
+  color: var(--border-strong);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+  flex: 1 1 200px;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-3);
+}
+
+.consent {
+  display: flex;
+  gap: var(--spacing-3);
+  align-items: flex-start;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.error {
+  margin: 0;
+  padding: var(--spacing-2) var(--spacing-3);
+  border-radius: var(--radius-sm);
+  background: #fdecea;
+  color: var(--error);
+}
+
+.submit {
+  align-self: flex-start;
+}
+
+.done {
+  display: flex;
+  gap: var(--spacing-3);
+  align-items: center;
+  background: #e3f4ea;
+  border-radius: var(--radius);
+  padding: var(--spacing-4);
+  color: var(--success);
+  font-weight: 600;
+}
+
+.done p {
+  margin: 0;
+}

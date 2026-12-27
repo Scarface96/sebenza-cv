@@ -1,0 +1,241 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-family-base);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--background) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.headerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-3) var(--spacing-4);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  text-decoration: none;
+  color: var(--foreground);
+  margin-right: auto;
+}
+
+.logoMark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #0b3d2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wordmark {
+  font-family: var(--font-family-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.wordmarkAccent {
+  color: var(--primary);
+}
+
+.nav {
+  display: flex;
+  gap: var(--spacing-4);
+}
+
+.navLink {
+  color: var(--foreground);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: var(--spacing-2) 0;
+}
+
+.navLink:hover {
+  color: var(--primary);
+}
+
+.navActive {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.cta {
+  flex: none;
+}
+
+.waHeader {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  min-height: 44px;
+  padding: 0 var(--spacing-4);
+  border-radius: var(--radius-full);
+  background: #e3f4ea;
+  color: #1f7a4d;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.waHeader:hover {
+  background: #d2ecdd;
+}
+
+.footerSmall a {
+  color: var(--primary);
+}
+
+.main {
+  flex: 1;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.footerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-8) var(--spacing-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-6) var(--spacing-12);
+  justify-content: space-between;
+}
+
+.footerBrand {
+  margin: 0 0 var(--spacing-1);
+  font-family: var(--font-family-display);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.footerText {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+  max-width: 340px;
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  font-size: 0.95rem;
+}
+
+.footerLinks a {
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+.footerLinks a:hover {
+  color: var(--primary);
+}
+
+.footerSmall {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted-foreground);
+  display: flex;
+  gap: var(--spacing-2);
+  align-items: center;
+}
+
+@media (max-width: 560px) {
+  .nav {
+    display: none;
+  }
+  .waHeaderText {
+    display: none;
+  }
+  .waHeader {
+    padding: 0 var(--spacing-3);
+  }
+}
+
+@media (max-width: 860px) {
+  .nav a:nth-child(2) {
+    display: none;
+  }
+}
+
+/* Line the header and footer up with the page content on wider screens. */
+@media (min-width: 561px) {
+  .headerInner,
+  .footerInner {
+    padding-left: var(--spacing-6);
+    padding-right: var(--spacing-6);
+  }
+}
+
+/* App-style bottom tabs on phones and small tablets (and inside the native app). */
+.tabbar {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .tabbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 55;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: color-mix(in srgb, var(--card) 96%, transparent);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--border);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 60px;
+    color: var(--muted-foreground);
+    text-decoration: none;
+    font-size: 0.72rem;
+    font-weight: 600;
+  }
+
+  .tab:focus-visible {
+    outline: none;
+    box-shadow: inset var(--shadow-focus);
+  }
+
+  .tabOn {
+    color: var(--primary);
+  }
+
+  .tabOn svg {
+    stroke-width: 2.5;
+  }
+
+  .shell:has(.tabbar) {
+    padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+  }
+}
